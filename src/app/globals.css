@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-charcoal: #0f1115;
+  --color-charcoal-raised: #14171d;
+  --color-charcoal-line: #23262e;
+  --color-champagne: #d4af37;
+  --color-champagne-muted: #c5a059;
+  --color-amber-warm: #e8bf6a;
+  --color-bone: #f4f1ea;
+  --color-bone-muted: #a8a49b;
+
+  --color-background: var(--color-charcoal);
+  --color-foreground: var(--color-bone);
+
+  --font-display: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+
+  --tracking-luxe: 0.32em;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-charcoal);
+    color: var(--color-bone);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+
+  ::selection {
+    background-color: var(--color-champagne);
+    color: var(--color-charcoal);
+  }
+}
+
+@layer components {
+  .eyebrow {
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: var(--tracking-luxe);
+    text-transform: uppercase;
+    color: var(--color-champagne-muted);
+  }
+
+  .rule-gold {
+    background: linear-gradient(
+      90deg,
+      transparent,
+      var(--color-champagne),
+      transparent
+    );
+  }
+
+  .surface {
+    background-color: var(--color-charcoal-raised);
+    border: 1px solid var(--color-charcoal-line);
+  }
+
+  .field {
+    width: 100%;
+    border-radius: 0.125rem;
+    border: 1px solid var(--color-charcoal-line);
+    background-color: rgba(15, 17, 21, 0.6);
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+    color: var(--color-bone);
+    outline: none;
+  }
+
+  .field::placeholder {
+    color: color-mix(in srgb, var(--color-bone-muted) 70%, transparent);
+  }
+
+  .field:focus {
+    border-color: var(--color-champagne-muted);
+  }
+
+  .ambient-glow {
+    background: radial-gradient(
+      60% 60% at 50% 40%,
+      rgba(212, 175, 55, 0.18),
+      transparent 70%
+    );
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
