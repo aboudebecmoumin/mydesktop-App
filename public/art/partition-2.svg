@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" width="1600" height="1100" role="img">
+  <defs>
+    <linearGradient id="bg-partition-1" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#1b1a17"/>
+      <stop offset="1" stop-color="#0f1115"/>
+    </linearGradient>
+    <radialGradient id="glow-partition-1" cx="0.5" cy="0.32" r="0.6">
+      <stop offset="0" stop-color="#c5a059" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#c5a059" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1100" fill="url(#bg-partition-1)"/>
+  <rect width="1600" height="1100" fill="url(#glow-partition-1)"/>
+  
+    <rect x="220" y="150" width="1160" height="800" fill="none" stroke="#c5a059" stroke-width="3" opacity="0.7"/>
+    <rect x="252" y="182" width="256" height="736" fill="#c5a059" opacity="0.04" stroke="#c5a059" stroke-opacity="0.35" stroke-width="2"/><rect x="540" y="182" width="256" height="736" fill="#c5a059" opacity="0.06" stroke="#c5a059" stroke-opacity="0.35" stroke-width="2"/><rect x="828" y="182" width="256" height="736" fill="#c5a059" opacity="0.08" stroke="#c5a059" stroke-opacity="0.35" stroke-width="2"/><rect x="1116" y="182" width="256" height="736" fill="#c5a059" opacity="0.1" stroke="#c5a059" stroke-opacity="0.35" stroke-width="2"/>
+    <line x1="220" y1="960" x2="1380" y2="960" stroke="#c5a059" stroke-width="4" opacity="0.6"/>
+  <rect width="1600" height="1100" fill="none" stroke="#c5a059" stroke-opacity="0.12" stroke-width="8"/>
+</svg>
